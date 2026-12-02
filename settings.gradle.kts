@@ -31,3 +31,6 @@ include(":lemonade")
 include(":tiptime")
 include(":affirmations")
 include(":grid")
+include(":lunch-tray")
+project(":lunch-tray").projectDir =
+    File(rootDir, "basic-android-kotlin-compose-training-lunch-tray/app/")
