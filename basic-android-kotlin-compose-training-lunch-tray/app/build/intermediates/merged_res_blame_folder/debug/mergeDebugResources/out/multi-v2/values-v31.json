@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.lunchtray.lunch-tray-mergeDebugResources-1:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\nickz\\.gradle\\caches\\9.6.0\\transforms\\292dec38fc43085fbbb11fca58b08e50\\transformed\\material3\\res\\values-v31\\values-v31.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "77",
+                        "endColumns": "12",
+                        "endOffsets": "5312"
+                    }
+                }
+            ]
+        }
+    ]
+}
