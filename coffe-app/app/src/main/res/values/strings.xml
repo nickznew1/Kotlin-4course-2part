@@ -14,13 +14,12 @@
   ~ limitations under the License.
   -->
 <resources>
-    <string name="app_name">Lunch Tray</string>
-    <string name="back_button">Back</string>
-    <string name="cancel">Cancel</string>
-    <string name="choose_accompaniment">Choose Accompaniment</string>
-    <string name="choose_entree">Choose Entree</string>
+    <string name="app_name">Рекомендации Магнитогорск</string>
+    <string name="cancel">Закрыть</string>
+    <string name="choose_accompaniment">Главное меню</string>
+    <string name="choose_entree">Главное меню</string>
     <string name="choose_side_dish">Choose Side Dish</string>
-    <string name="next">Next</string>
+    <string name="next">Далее</string>
     <string name="order_checkout">Order Checkout</string>
     <string name="start_order">Start Order</string>
     <string name="order_summary">Order Summary</string>
@@ -28,4 +27,9 @@
     <string name="tax">Tax: %s</string>
     <string name="total">Total: %s</string>
     <string name="submit">Submit</string>
+    <string name="choose_category">Выберите тип заведения</string>
+    <string name="coffee_shops">Кофейни</string>
+    <string name="cafes">Кафе</string>
+    <string name="place_details">Информация о заведении</string>
+    <string name="back_button">Назад</string>
 </resources>

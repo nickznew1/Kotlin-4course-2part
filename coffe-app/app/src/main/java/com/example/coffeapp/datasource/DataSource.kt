@@ -15,78 +15,62 @@
  */
 package com.example.coffeapp.datasource
 
-import com.example.coffeapp.model.MenuItem.AccompanimentItem
-import com.example.coffeapp.model.MenuItem.EntreeItem
-import com.example.coffeapp.model.MenuItem.SideDishItem
+import com.example.coffeapp.R
+import com.example.coffeapp.model.Place
 
 /**
  * Map of available menu items to be displayed in the menu fragments.
  */
 object DataSource {
 
-    val entreeMenuItems = listOf(
-        EntreeItem(
-            name = "Cauliflower",
-            description = "Whole cauliflower, brined, roasted, and deep fried",
-            price = 7.00,
+    val coffeeShops: List<Place> = listOf(
+
+        Place.CoffeeShop(
+            id = "coffee_1",
+            name = "Coffee House",
+            description = "Уютная кофейня с ароматным кофе, " +
+                    "свежими десертами и приятной атмосферой.",
+            address = "ул. Ленина, 12",
+            imageRes = R.drawable.kofe
         ),
-        EntreeItem(
-            name = "Three Bean Chili",
-            description = "Black beans, red beans, kidney beans, slow cooked, topped with onion",
-            price = 4.00,
-        ),
-        EntreeItem(
-            name = "Mushroom Pasta",
-            description = "Penne pasta, mushrooms, basil, with plum tomatoes cooked in garlic " +
-                    "and olive oil",
-            price = 5.50,
-        ),
-        EntreeItem(
-            name = "Spicy Black Bean Skillet",
-            description = "Seasonal vegetables, black beans, house spice blend, served with " +
-                    "avocado and quick pickled onions",
-            price = 5.50,
+
+        Place.CoffeeShop(
+            id = "coffee_2",
+            name = "Bean Brew",
+            description = "Современная кофейня с большим " +
+                    "выбором кофейных напитков.",
+            address = "ул. Пушкина, 34",
+            imageRes = R.drawable.kofe2
         )
     )
 
-    val sideDishMenuItems = listOf(
-        SideDishItem(
-            name = "Summer Salad",
-            description = "Heirloom tomatoes, butter lettuce, peaches, avocado, balsamic dressing",
-            price = 2.50,
+
+    val cafes: List<Place> = listOf(
+
+        Place.Cafe(
+            id = "cafe_1",
+            name = "Italian Cafe",
+            description = "Кафе с итальянской кухней, " +
+                    "свежими ингредиентами и домашними десертами.",
+            address = "пр. Мира, 25",
+            imageRes = R.drawable.kofe3
         ),
-        SideDishItem(
-            name = "Butternut Squash Soup",
-            description = "Roasted butternut squash, roasted peppers, chili oil",
-            price = 3.00,
-        ),
-        SideDishItem(
-            name = "Spicy Potatoes",
-            description = "Marble potatoes, roasted, and fried in house spice blend",
-            price = 2.00,
-        ),
-        SideDishItem(
-            name = "Coconut Rice",
-            description = "Rice, coconut milk, lime, and sugar",
-            price = 1.50,
+
+        Place.Cafe(
+            id = "cafe_2",
+            name = "Family Cafe",
+            description = "Уютное семейное кафе с разнообразным " +
+                    "меню и комфортной обстановкой.",
+            address = "ул. Садовая, 8",
+            imageRes = R.drawable.kofe4
         )
     )
 
-    val accompanimentMenuItems = listOf(
-        AccompanimentItem(
-            name = "Lunch Roll",
-            description = "Fresh baked roll made in house",
-            price = 0.50,
-        ),
-        AccompanimentItem(
-            name = "Mixed Berries",
-            description = "Strawberries, blueberries, raspberries, and huckleberries",
-            price = 1.00,
-        ),
-        AccompanimentItem(
-            name = "Pickled Veggies",
-            description = "Pickled cucumbers and carrots, made in house",
-            price = 0.50,
-        )
-    )
+
+    private val allPlaces = coffeeShops + cafes
+
+
+    fun findPlace(id: String): Place? {
+        return allPlaces.firstOrNull { it.id == id }
+    }
 }
