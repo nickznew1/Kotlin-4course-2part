@@ -90,7 +90,7 @@ fun LunchTrayBar(
 fun LunchTrayApp() {
 
 
-    // Create ViewModel
+
     val viewModel: OrderViewModel = viewModel()
     val navController: NavHostController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
