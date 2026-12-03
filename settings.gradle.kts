@@ -33,4 +33,7 @@ include(":affirmations")
 include(":grid")
 include(":lunch-tray")
 project(":lunch-tray").projectDir =
-    File(rootDir, "basic-android-kotlin-compose-training-lunch-tray/app/")
+    File(rootDir, "basic-android-kotlin-compose-training-lunch-tra/app/")
+include(":coffe-app")
+project(":coffe-app").projectDir =
+    File(rootDir, "coffe-app/app/")

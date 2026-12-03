@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.example.lunchtray.ui
+package com.example.coffeapp.ui
 
 import androidx.lifecycle.ViewModel
-import com.example.lunchtray.model.MenuItem
-import com.example.lunchtray.model.MenuItem.AccompanimentItem
-import com.example.lunchtray.model.MenuItem.EntreeItem
-import com.example.lunchtray.model.MenuItem.SideDishItem
-import com.example.lunchtray.model.OrderUiState
+import com.example.coffeapp.model.MenuItem
+import com.example.coffeapp.model.MenuItem.AccompanimentItem
+import com.example.coffeapp.model.MenuItem.EntreeItem
+import com.example.coffeapp.model.MenuItem.SideDishItem
+import com.example.coffeapp.model.OrderUiState
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

@@ -19,7 +19,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.lunchtray"
+    namespace = "com.example.coffeapp"
     compileSdk = 37
 
     defaultConfig {

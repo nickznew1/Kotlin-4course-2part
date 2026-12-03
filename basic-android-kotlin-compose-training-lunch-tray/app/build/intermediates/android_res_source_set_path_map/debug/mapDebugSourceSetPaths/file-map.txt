@@ -1,7 +1,0 @@
-com.example.lunchtray.lunch-tray-updated_navigation_xml-0 C:\GitHubProjects\kotlin\4course-2\basic-android-kotlin-compose-training-lunch-tray\app\build\generated\updated_navigation_xml\debug
-com.example.lunchtray.lunch-tray-packageDebugResources-1 C:\GitHubProjects\kotlin\4course-2\basic-android-kotlin-compose-training-lunch-tray\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.lunchtray.lunch-tray-packageDebugResources-2 C:\GitHubProjects\kotlin\4course-2\basic-android-kotlin-compose-training-lunch-tray\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.lunchtray.lunch-tray-debug-3 C:\GitHubProjects\kotlin\4course-2\basic-android-kotlin-compose-training-lunch-tray\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.lunchtray.lunch-tray-debug-4 C:\GitHubProjects\kotlin\4course-2\basic-android-kotlin-compose-training-lunch-tray\app\src\debug\res
-com.example.lunchtray.lunch-tray-main-5 C:\GitHubProjects\kotlin\4course-2\basic-android-kotlin-compose-training-lunch-tray\app\src\main\res
-gradleHome-0 C:\Users\nickz\.gradle

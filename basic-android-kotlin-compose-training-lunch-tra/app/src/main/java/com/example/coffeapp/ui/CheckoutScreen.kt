@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.example.lunchtray.ui
+package com.example.coffeapp.ui
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
@@ -34,10 +34,10 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.lunchtray.R
-import com.example.lunchtray.datasource.DataSource
-import com.example.lunchtray.model.MenuItem
-import com.example.lunchtray.model.OrderUiState
+import com.example.coffeapp.R
+import com.example.coffeapp.datasource.DataSource
+import com.example.coffeapp.model.MenuItem
+import com.example.coffeapp.model.OrderUiState
 
 @Composable
 fun CheckoutScreen(

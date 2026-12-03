@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.example.lunchtray.ui
+package com.example.coffeapp.ui
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -22,10 +22,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.lunchtray.R
-import com.example.lunchtray.datasource.DataSource
-import com.example.lunchtray.model.MenuItem
-import com.example.lunchtray.model.MenuItem.SideDishItem
+import com.example.coffeapp.R
+import com.example.coffeapp.datasource.DataSource
+import com.example.coffeapp.model.MenuItem
+import com.example.coffeapp.model.MenuItem.SideDishItem
 
 @Composable
 fun SideDishMenuScreen(
